@@ -1,0 +1,9 @@
+# O Worker de e-mail chama esta função sem login de usuário; ela se protege com HIG_SEGREDO_ENTRADA.
+[functions.receber-email]
+verify_jwt = false
+
+[functions.lembretes-diarios]
+verify_jwt = false
+
+[functions.ler-print]
+verify_jwt = true

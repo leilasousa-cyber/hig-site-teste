@@ -1,0 +1,9 @@
+name = "hig-entrada-email"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Troque pelo endereço da sua função no Supabase
+URL_FUNCAO = "https://SEU-PROJETO.supabase.co/functions/v1/receber-email"
+
+# O segredo NÃO fica aqui. Grave com:  npx wrangler secret put HIG_SEGREDO_ENTRADA
